@@ -43,7 +43,7 @@ The game otherwise follows normal chess rules of checkmating, stalemating, scori
 ## Setup and Compilation
 
 1. Ensure you have the necessary libraries for graphical display. For Unix-based systems, use:
-   g++14 window.cc graphicsdemo.cc -o graphicsdemo -lX11
+   `g++ window.cc graphicsdemo.cc -o graphicsdemo -lX11 -lpng`
 
 2. For graphical display setup:
    - Linux: SSH with the `-Y` option.
